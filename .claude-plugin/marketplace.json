@@ -1,0 +1,18 @@
+{
+  "name": "korean-webnovel-kit",
+  "description": "한국어 웹소설 연재를 돕는 Claude Code 플러그인 모음",
+  "owner": {
+    "name": "seunghyeon"
+  },
+  "plugins": [
+    {
+      "name": "novel-kit",
+      "description": "한국 웹소설 연재 집필 도구. 작품 세팅, 콘티, 집필 전 자료 묶음, 원고, 연속성과 문체 점검, 말투 DNA, 장부 정리, Codex 검토, 설정 변경 영향 범위, 한 화 관문",
+      "version": "0.1.0",
+      "source": "./novel-kit",
+      "author": {
+        "name": "seunghyeon"
+      }
+    }
+  ]
+}
